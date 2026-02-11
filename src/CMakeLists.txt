@@ -35,6 +35,7 @@ set(ROARING_SRC
     memory.c
     roaring.c
     roaring64.c
+    roaring64_simple.c
     roaring_priority_queue.c
     roaring_array.c)
 
